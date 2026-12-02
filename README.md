@@ -6,7 +6,7 @@ To start an archive, copy this README into the chosen directory. Keep existing r
 
 ## Read
 
-Start from READMEs; open evidence and working as the task needs. Read each post against its date and look for later posts that change it; reposting old evidence does not make it current. Where a claim may have changed, re-run its working rather than trust the README. Say where access or certainty runs out.
+Start from READMEs; open evidence and working as the task needs. Read each post against its date and check for outcome notes or later posts that change it; reposting old evidence does not make it current. Where a claim may have changed, re-run its working rather than trust the README. Say where access or certainty runs out.
 
 ## Post
 
@@ -16,5 +16,5 @@ Start from READMEs; open evidence and working as the task needs. Read each post 
 - Outputs: keep what was delivered, as delivered, with who received it, when and how.
 - `README.md`: the entry a later agent finds by search. A few lines: the ask as given, the result with the names and figures someone would search for, decisions made, what wasn't checked, and pointers to the files. Don't repeat what a file in the post already says. Where it matters, say whether a claim was observed, inferred, proposed or decided.
 - Link with relative paths within an archive and provider URLs across archives.
-- Change a post freely while its task is active. Afterwards, record developments and corrections as new posts that link what they change, and link to them from the changed post's README; other edits must keep the meaning. Archive-wide changes need the owner.
+- Change a post freely while its task is active. Afterwards, keep the original record intact (other edits must keep the meaning) and append only dated, high-signal outcomes—corrections, supersessions, resolutions, substantive edits made before acting, or repeated inaction (not isolated skips). Put a brief dated note in the post's README when a line suffices; record fuller developments in a new post and link both ways. Archive-wide changes need the owner.
 - Apply the archive's disclosure, privacy and retention rules to everything in the post, including links. Never store live credentials or token-bearing URLs. Check the post through the readers' access route. Run Git operations and change permissions only as authorized.
