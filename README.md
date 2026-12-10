@@ -6,15 +6,15 @@ To start an archive, copy this README into the chosen directory. Keep existing r
 
 ## Read
 
-Start from READMEs; open evidence and working as the task needs. Read each post against its date and check for outcome notes or later posts that change it—reposting old files does not make them current. Where something may have changed, re-run the checks rather than trust the README. Say plainly where access or certainty runs out.
+Start from READMEs; open source files and working as the task needs. Read each post against its date and look for later updates that change it—old records don't stay current just because they're kept. If facts may have moved on, re-run the checks rather than trust an old summary. Be plain about where access or certainty runs out.
 
 ## Post
 
-- Make a `YYYY-MM-DD-short-description/` folder directly in the archive, dated when first recorded. Its name never changes.
-- Evidence: keep the original files as received, with dates, where they came from, and versions—or link to another post or a stable source readers can reach.
-- Working: keep the steps taken (queries, scripts, checks, extracts, dead ends), as done. Leave out caches and environments.
+- Put each post in a `YYYY-MM-DD-short-description/` folder directly in the archive, dated when first recorded. Keep the folder name stable so links don't break.
+- Evidence: keep the original files as received (with dates, sources, and versions), or link to another post or a stable source readers can reach, so later work can trace claims back to the source.
+- Working: keep enough of how you got there—including dead ends—that someone else can follow or re-run the work later. Leave out temporary caches and environments.
 - Outputs: keep what was delivered, as delivered, noting who received it, when, and how.
-- `README.md`: the entry a later agent finds by search. Write in plain, natural language—a few lines covering the ask as given, the result with the names and figures someone would search for, decisions made, what wasn't checked, and pointers to the files. Don't repeat what a file in the post already says. Make clear in plain words what you saw, what you inferred, what you're proposing, and what was decided.
-- Link with relative paths within an archive and full URLs across archives.
-- Change a post freely while its task is active. Afterwards, leave the original record intact and add only dated notes when something meaningful changes—a correction, a later decision that replaces it, a resolution, a major change made before acting, or something repeatedly left undone. A brief dated line in the README is enough for small updates; put bigger developments in a new post and link both ways. Archive-wide changes need the owner.
-- Apply the archive's disclosure, privacy, and retention rules to everything in the post, including links. Never store live passwords, keys, or signed URLs with tokens. Check that readers can open the post and its links. Run Git operations and change permissions only as authorized.
+- `README.md`: the front door a later agent finds by search. Keep it short and written in plain, natural language: what was asked, the main takeaways (with the names and figures someone would search for), what was decided, what wasn't checked, and pointers to the files. Don't repeat what's already inside the files. Where it matters, make clear in ordinary words what is fact, what is an assumption or recommendation, and what was actually decided.
+- Use relative paths within an archive and full URLs across archives so links keep working everywhere.
+- Change a post freely while its task is active. Once it's settled, leave the original record intact so history stays honest, and add a dated follow-up only when a later reader would otherwise be misled. A short note in the README fits minor updates; bigger developments belong in a new post linked both ways. Archive-wide changes need the owner.
+- Respect the archive's privacy, sharing, and retention rules across the whole post, including links. Never store live account credentials or temporary access links. Make sure intended readers can open the post and its links, and only run Git or permission changes when authorized.
